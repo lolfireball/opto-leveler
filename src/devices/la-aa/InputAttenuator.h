@@ -1,4 +1,4 @@
-// Modified by lolfireball, 2026-12-25, for OPTO 2A; the original is by ClouDSP. See README.md.
+// Modified by lolfireball, 2026-12-25, for OPTO LEVELER; the original is by ClouDSP. See README.md.
 #pragma once
 
 #include "devices/la-aa/LevelingAmpValues.h"

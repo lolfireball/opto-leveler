@@ -1,7 +1,7 @@
 {
-  "name": "OPTO 2A",
+  "name": "OPTO LEVELER",
   "manufacturer": "lolfireball",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "sdk-version": "1.2",
   "format": "vst2",
   "kind": "effect",
@@ -9,7 +9,7 @@
   "numInputs": 2,
   "numOutputs": 2,
   "category": "Effect",
-  "shortName": "OPTO 2A",
+  "shortName": "OPTO LEVELER",
   "knobs": [
     {
       "parameter": 1,
@@ -25,8 +25,8 @@
     }
   ],
   "shiftKnobs": [],
-  "file32": "VST/opto-2a-arm32.so",
-  "file64": "VST/opto-2a-arm64.so",
+  "file32": "VST/opto-leveler-arm32.so",
+  "file64": "VST/opto-leveler-arm64.so",
   "description": "Tube opto leveling amplifier with Compress and Limit. Based on ASP LA-AA by ClouDSP.",
   "author": "lolfireball",
   "url": "",

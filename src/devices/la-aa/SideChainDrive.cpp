@@ -1,4 +1,4 @@
-// Modified by lolfireball, 2026-12-25, for OPTO 2A; the original is by ClouDSP. See README.md.
+// Modified by lolfireball, 2026-12-25, for OPTO LEVELER; the original is by ClouDSP. See README.md.
 // spec §4 P1: side-chain amplifier V3, HF control, bass lift, panel driver V4.
 #include "devices/la-aa/SideChainDrive.h"
 

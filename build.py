@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds OPTO 2A with the SDK's tools/build.py. Takes the same options, without the project folder.
+"""Builds OPTO LEVELER with the SDK's tools/build.py. Takes the same options, without the project folder.
 
 The circuit model needs two compiler settings the SDK does not use, so run this instead of tools/build.py:
   C++20, and fused multiply-add (one instruction, one rounding). ClouDSP turns that off to get the

@@ -1,4 +1,4 @@
-// Modified by lolfireball, 2026-12-25, for OPTO 2A; the original is by ClouDSP. See README.md.
+// Modified by lolfireball, 2026-12-25, for OPTO LEVELER; the original is by ClouDSP. See README.md.
 // spec §4 S3, S4: idle point and open-loop curve of the line amplifier, from the circuit values.
 #include "devices/la-aa/AmplifierCurve.h"
 

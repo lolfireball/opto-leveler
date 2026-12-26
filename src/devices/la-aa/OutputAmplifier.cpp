@@ -1,4 +1,4 @@
-// Modified by lolfireball, 2026-12-25, for OPTO 2A; the original is by ClouDSP. See README.md.
+// Modified by lolfireball, 2026-12-25, for OPTO LEVELER; the original is by ClouDSP. See README.md.
 // spec §4 S3 to S5: feedback loop of the line amplifier, C5 and the output transformer T2.
 #include "devices/la-aa/OutputAmplifier.h"
 

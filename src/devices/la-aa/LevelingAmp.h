@@ -1,4 +1,4 @@
-// Modified by lolfireball, 2026-12-25, for OPTO 2A; the original is by ClouDSP. See README.md.
+// Modified by lolfireball, 2026-12-25, for OPTO LEVELER; the original is by ClouDSP. See README.md.
 #pragma once
 
 #include "components/math/DoublePair.h"
@@ -22,7 +22,7 @@ namespace analog::la_aa {
 // Optical leveling amplifier, spec §2: S1 and S2, the side-chain P1 and the cell that closes the
 // loop (LevelingLoop), then GAIN and S3 to S5 (OutputAmplifier).
 //
-// OPTO 2A: stereo only and always linked: one cell, driven by the louder side, so both sides are
+// OPTO LEVELER: stereo only and always linked: one cell, driven by the louder side, so both sides are
 // turned down by the same amount. ClouDSP's also has mono and independent channels.
 class LevelingAmp final {
   public:

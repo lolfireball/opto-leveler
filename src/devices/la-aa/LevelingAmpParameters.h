@@ -1,10 +1,10 @@
-// Modified by lolfireball, 2026-12-25, for OPTO 2A; the original is by ClouDSP. See README.md.
+// Modified by lolfireball, 2026-12-25, for OPTO LEVELER; the original is by ClouDSP. See README.md.
 #pragma once
 
 #include <array>
 #include <cstddef>
 
-// Spec §3 "Parameter IDs". OPTO 2A: without ClouDSP's HF side-chain control, which stays flat.
+// Spec §3 "Parameter IDs". OPTO LEVELER: without ClouDSP's HF side-chain control, which stays flat.
 namespace analog::la_aa {
 
 enum Parameter : std::size_t { peakReduction, gain, mode, parameterCount };

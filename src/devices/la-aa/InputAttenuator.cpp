@@ -1,4 +1,4 @@
-// Modified by lolfireball, 2026-12-25, for OPTO 2A; the original is by ClouDSP. See README.md.
+// Modified by lolfireball, 2026-12-25, for OPTO LEVELER; the original is by ClouDSP. See README.md.
 // spec §4 S1 (input transformer) and S2 (R5, R6, R7, R1, R2 and the cell).
 #include "devices/la-aa/InputAttenuator.h"
 

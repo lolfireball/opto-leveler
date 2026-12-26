@@ -1,6 +1,6 @@
-# OPTO 2A
+# OPTO LEVELER
 
-![The OPTO 2A panel on the MPC's screen](docs/screenshot.png)
+![The OPTO LEVELER panel on the MPC's screen](docs/screenshot.png)
 
 A tube opto leveling amplifier for Akai MPC standalone, by lolfireball. It is a modified version of
 [ASP LA-AA](https://github.com/cloudsp-audio/asp-la-aa) 1.1.0 by **ClouDSP**: the same circuit model, cut down to the controls
@@ -62,8 +62,8 @@ in double precision. Changed files say so in their first line; notes marked `lol
 **CPU,** estimated for the MPC's kind of processor, one instance at 44.1 kHz: from about 13 % of a Cortex-A55 core at
 1.8 GHz to about 1 %. On the ARM64 computer it was built on, it takes 4.4 times less than before.
 
-**Tested** with the SDK's host simulator and by lolfireball on an MPC Live III, where everything worked. CPU use has not been
-measured on an MPC.
+**Tested** with the SDK's host simulator. lolfireball ran version 0.1.1 on an MPC Live III (MPC OS 3.11.0) and everything
+worked; 0.1.2 changes only the name. CPU use has not been measured on an MPC.
 
 ## The needle
 
@@ -74,11 +74,15 @@ An MPC gives a plugin no level for its screen, so the plugin moves the needle th
 
 Standalone MPC with MPC OS 3.10.1 or later:
 
-1. Build it (below), or take `opto-2a-0.1.1-mpc.zip` from the [Releases page](https://github.com/lolfireball/opto-2a/releases).
-2. Copy the folder `lolfireball - VST - OPTO 2A` into a folder named `VST2 Plugins` at the top level of a USB drive, an
+1. Build it (below), or take `opto-leveler-0.1.2-mpc.zip` from the [Releases page](https://github.com/lolfireball/opto-leveler/releases).
+2. Copy the folder `lolfireball - VST - OPTO LEVELER` into a folder named `VST2 Plugins` at the top level of a USB drive, an
    SD card or the internal drive.
 3. On the MPC, open Preferences > Enhancements (Beta) and switch on Enable Enhancements and External Plugin Support.
 4. The plugin is under External Plugins, as an insert effect.
+
+**Coming from OPTO 2A?** That was this plugin's name up to version 0.1.1. The sound, the panel and the presets are the same.
+Delete the folder `lolfireball - VST - OPTO 2A` before you install this one. The MPC finds a plugin by its name, so
+projects and presets you saved with OPTO 2A may not find OPTO LEVELER: note your settings before you switch.
 
 After an update that changes the panel, replace the whole folder and restart the MPC. It also runs on an MPC Sample
 (firmware 1.4.0 or later) as a Knob FX.
@@ -93,8 +97,8 @@ own compiler:
 ```
 git clone https://github.com/inmusic-software/mpc-plugin-builder-sdk.git
 cd mpc-plugin-builder-sdk
-git apply ../opto-2a/sdk-patch/knobs-follow-presets.patch
-cd ../opto-2a
+git apply ../opto-leveler/sdk-patch/knobs-follow-presets.patch
+cd ../opto-leveler
 MPC_SDK=../mpc-plugin-builder-sdk python3 build.py
 python3 ../mpc-plugin-builder-sdk/tools/package.py .
 ```

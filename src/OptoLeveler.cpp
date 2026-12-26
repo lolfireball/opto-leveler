@@ -1,4 +1,4 @@
-// OPTO 2A - a tube opto leveling amplifier for the MPC, by lolfireball.
+// OPTO LEVELER - a tube opto leveling amplifier for the MPC, by lolfireball.
 //
 // SPDX-License-Identifier: AGPL-3.0-only
 //
@@ -47,10 +47,10 @@ constexpr auto kOversampling = shared::OversamplingFactor::x2;
 
 } // namespace
 
-class OPTO2A : public mpc::Plugin
+class OptoLeveler : public mpc::Plugin
 {
 public:
-    OPTO2A() : mpc::Plugin(makeInfo())
+    OptoLeveler() : mpc::Plugin(makeInfo())
     {
         addParam(mpc::intParam   ("gain",           "Gain",           0, 100, 28));
         addParam(mpc::intParam   ("peak_reduction", "Peak Reduction", 0, 100, 0));
@@ -59,7 +59,7 @@ public:
         mpc::Param vu = mpc::floatParam("vu", "VU", 0.0f, 1.0f, VuNeedle::kZeroVu, "", 2);
         vu.automatable = false;   // keeps the moving needle out of automation recordings
         addParam(vu);
-        if (numParams() != kNumParams) mpc::log("OPTO 2A: parameter count mismatch");
+        if (numParams() != kNumParams) mpc::log("OPTO LEVELER: parameter count mismatch");
     }
 
     void prepare(double sampleRate, int) override
@@ -110,7 +110,7 @@ private:
     static mpc::PluginInfo makeInfo()
     {
         mpc::PluginInfo info;
-        info.name           = "OPTO 2A";
+        info.name           = "OPTO LEVELER";
         info.vendor         = "lolfireball";                   // == plugin.json "manufacturer"
         info.uniqueId       = MPC_FOURCC('L', 'H', 'O', '2');  // == plugin.json "uid"
         info.version        = 1000;
@@ -185,4 +185,4 @@ private:
     bool ready_ = false;
 };
 
-MPC_PLUGIN_ENTRY(OPTO2A)
+MPC_PLUGIN_ENTRY(OptoLeveler)
