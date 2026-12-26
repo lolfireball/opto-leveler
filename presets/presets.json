@@ -1,0 +1,85 @@
+{
+  "presets": [
+    {
+      "name": "Default",
+      "number": 0,
+      "values": {
+        "gain": 28,
+        "peak_reduction": 0,
+        "mode": "Compress"
+      }
+    },
+    {
+      "folder": "Vocals",
+      "name": "Velvet Lead Vocal",
+      "values": {
+        "gain": 34,
+        "peak_reduction": 47,
+        "mode": "Compress"
+      }
+    },
+    {
+      "folder": "Vocals",
+      "name": "Vocal Peak Catcher",
+      "values": {
+        "gain": 32,
+        "peak_reduction": 39,
+        "mode": "Limit"
+      }
+    },
+    {
+      "folder": "Vocals",
+      "name": "Pop Vocal Up Front",
+      "values": {
+        "gain": 39,
+        "peak_reduction": 53,
+        "mode": "Limit"
+      }
+    },
+    {
+      "folder": "Vocals",
+      "name": "Feather Ballad Vocal",
+      "values": {
+        "gain": 26,
+        "peak_reduction": 29,
+        "mode": "Compress"
+      }
+    },
+    {
+      "folder": "Bass",
+      "name": "Even Bass DI",
+      "values": {
+        "gain": 28,
+        "peak_reduction": 34,
+        "mode": "Compress"
+      }
+    },
+    {
+      "folder": "Guitar",
+      "name": "Clean Lead Sustain",
+      "values": {
+        "gain": 43,
+        "peak_reduction": 60,
+        "mode": "Limit"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "Room Mic Crush",
+      "values": {
+        "gain": 65,
+        "peak_reduction": 75,
+        "mode": "Limit"
+      }
+    },
+    {
+      "folder": "Creative",
+      "name": "Reverb Tail Swell",
+      "values": {
+        "gain": 52,
+        "peak_reduction": 70,
+        "mode": "Compress"
+      }
+    }
+  ]
+}

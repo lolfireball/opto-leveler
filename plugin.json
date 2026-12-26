@@ -1,0 +1,34 @@
+{
+  "name": "OPTO 2A",
+  "manufacturer": "lolfireball",
+  "version": "0.1.1",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "LHO2",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "OPTO 2A",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Peak Red"
+    },
+    {
+      "parameter": 0,
+      "label": "Gain"
+    },
+    {
+      "parameter": 2,
+      "label": "Mode"
+    }
+  ],
+  "shiftKnobs": [],
+  "file32": "VST/opto-2a-arm32.so",
+  "file64": "VST/opto-2a-arm64.so",
+  "description": "Tube opto leveling amplifier with Compress and Limit. Based on ASP LA-AA by ClouDSP.",
+  "author": "lolfireball",
+  "url": "",
+  "license": "AGPL-3.0"
+}
